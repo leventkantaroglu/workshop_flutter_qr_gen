@@ -1,6 +1,6 @@
 {
-    "name": "workshop_flutter_qr_gen",
-    "short_name": "workshop_flutter_qr_gen",
+    "name": "Safe QR",
+    "short_name": "Safe QR",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
